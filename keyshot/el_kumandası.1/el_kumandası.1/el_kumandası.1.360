@@ -1,0 +1,10 @@
+{
+    "horizontalFrames": 18,
+    "horizontalStartingIndex": 9,
+    "horizontalWrap": true,
+    "name": "el_kumandası.1",
+    "type": "KeyShotXR",
+    "verticalFrames": 5,
+    "verticalStartingIndex": 2,
+    "verticalWrap": false
+}
